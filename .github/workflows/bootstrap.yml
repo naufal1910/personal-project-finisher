@@ -1,0 +1,20 @@
+name: Readiness CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  bootstrap:
+    name: readiness-bootstrap
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Confirm runner execution
+        run: printf '%s\n' 'Readiness bootstrap executed'
