@@ -45,7 +45,7 @@ export default function Home() {
           <p className="preview-subtitle">A project with a finish line.</p>
           <div className="progress-label"><span>Progress</span><strong>2 of 5 tasks</strong></div>
           <div className="progress-track" role="img" aria-label="Project progress: 2 of 5 tasks complete"><span /></div>
-          <div className="next-task"><span className="task-check" aria-hidden="true">✓</span><div><small>NEXT UP</small><strong>Sketch the first draft</strong></div><span className="task-arrow" aria-hidden="true">↗</span></div>
+          <div className="next-task"><span className="task-check" aria-hidden="true">○</span><div><small>NEXT UP</small><strong>Sketch the first draft</strong></div><span className="task-arrow" aria-hidden="true">↗</span></div>
           <div className="preview-footer"><span>One step at a time</span><span aria-hidden="true">✳</span></div>
           <span className="sparkle sparkle-one" aria-hidden="true">✳</span>
           <span className="sparkle sparkle-two" aria-hidden="true">✳</span>
