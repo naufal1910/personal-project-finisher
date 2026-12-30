@@ -1,23 +1,37 @@
 # Personal Project Finisher
 
-A personal productivity web application for finishing goal-based projects through clear outcomes, task organization, and focused work.
+A small, responsive starting point for turning meaningful plans into finished work. This repository currently contains a static landing page only; it does not implement project management, accounts, persistence, or a live service.
 
-## Planned MVP
+## Requirements
 
-- Define projects with explicit finish conditions.
-- Organize tasks in To Do, In Progress, and Done.
-- Track task-linked focus sessions and review progress and history.
-- Use a shared timer and project data across authenticated desktop and mobile browsers.
-- Explicitly finish projects when the intended outcome is achieved.
+- Node.js **24.24.0** (`.nvmrc`)
+- npm **11.21.3** (`packageManager` in `package.json`)
 
-## Project status
+Check your local tools before setup:
 
-Pre-implementation. Features described above are planned, not implemented. Source code will be public; application access and personal data are intended to remain private. No live application or public registration is available as part of this initialization.
+```sh
+node --version
+npm --version
+```
 
-## Development
+Use a Node version manager to select Node 24.24.0 and its bundled npm 11.21.3 if necessary. The project declares exact engine pins and enables npm's `engine-strict` check.
 
-Work will be tracked through GitHub issues and pull requests. Material changes require engineering review and explicit maintainer approval before merge. Do not include credentials, private user data, or internal records in issues, pull requests, logs, or commits.
+## Local development
 
-## License
+```sh
+npm ci
+npm run dev
+```
 
-MIT. See [LICENSE](LICENSE).
+Open http://localhost:3000. To verify a production build and serve it locally:
+
+```sh
+npm run build
+npm start
+```
+
+The build is local; this repository does not configure deployment.
+
+## Dependency evidence
+
+For exact package metadata, advisory checks, resolved-graph audit, and recorded local scaffold verification, see the [dependency baseline](docs/dependency-baseline.md). Its findings are dated and do not guarantee future security.
