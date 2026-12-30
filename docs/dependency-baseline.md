@@ -14,7 +14,7 @@
 
 ## Scaffold validation
 
-On 2026-12-30, exact package metadata was checked against the official Node release index and exact npm registry manifests before package use. The selected type-package pins are `@types/node` 24.10.10, `@types/react` 19.3.4, and `@types/react-dom` 19.3.0.
+On 2026-12-30, exact package metadata was checked against the official Node release index and exact npm registry manifests before package use.
 
 - `npm install --package-lock-only --ignore-scripts --no-audit --no-fund` resolved the committed lockfile without running package scripts.
 - `npm audit --json` on the resolved graph reported 0 vulnerabilities across 72 dependencies, including optional platform entries. After clean install, `npm audit --audit-level=low` also reported 0 vulnerabilities.
