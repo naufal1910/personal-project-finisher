@@ -29,6 +29,7 @@ export default function Home() {
 
       <section className="hero" id="home" aria-labelledby="hero-title">
         <div className="hero-copy">
+          <p className="scaffold-label">Illustrative scaffold · sample page</p>
           <p className="eyebrow"><span className="status-dot" /> A calmer way to make progress</p>
           <h1 id="hero-title">Big plans,<br /><span>finished</span> well.</h1>
           <p className="hero-description">
